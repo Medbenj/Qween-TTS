@@ -1,13 +1,12 @@
 ---
-title: Qween TTS
-emoji: 👀
-colorFrom: purple
-colorTo: pink
+title: Qwen3-TTS Demo
+emoji: 🎙️
+colorFrom: blue
+colorTo: purple
 sdk: gradio
-sdk_version: 6.8.0
-python_version: '3.12'
+sdk_version: 5.33.0
 app_file: app.py
 pinned: false
+license: apache-2.0
+suggested_hardware: zero-a10g
 ---
-
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
